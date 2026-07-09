@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title_about">About Us | Stellabold</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/stellabold-favicon.png">
+    
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- SEO -->
+    <meta 
+        name="description"
+        content="Stellabold helps organizations scale through technology with advisory and implementation services focused on measurable business outcomes.">
+
+    <meta 
+        name="keywords"
+        content="technology implementation, fintech, SaaS, automation, digital transformation, consulting">
+
+    <meta 
+        name="author"
+        content="Stellabold">
+
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="About Us | Stellabold">
+    <meta property="og:description" content="Implementation services built around business outcomes, not activity.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/stellabold-cover.png">
+
+
+    <!-- Twitter -->
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Us | Stellabold">
+    <meta name="twitter:description" content="Technology implementation focused on measurable impact.">
+    <meta name="twitter:image" content="assets/stellabold-cover.png">
+
+
+    <!-- Favicon -->
+    <link 
+        rel="icon"
+        type="image/png"
+        href="assets/favicon.png">
+
+
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif']
+                    },
+
+                    colors: {
+
+                        stella: {
+
+                            accent: "#2563EB",
+                            dark: "#0F172A",
+                            light: "#F8FAFC"
+
+                        }
+
+                    }
+
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+</head>
+
+<body>
+
+<!-- ====================================================== -->
+<!-- NAVBAR -->
+<!-- ====================================================== -->
+
+<header class="navbar">
+
+    <div class="stella-container">
+
+        <!-- LOGO -->
+
+        <a href="index.html" class="logo">
+
+            <img
+                src="assets/stellabold-logo.png"
+                alt="Stellabold logo"
+
+                onerror="
+                this.style.display='none';
+                this.nextElementSibling.style.display='inline';
+                "
+            >
+
+            <span class="logo-text">
+
+                STELLABOLD<span>.</span>
+
+            </span>
+
+        </a>
+
+
+        <!-- DESKTOP NAVIGATION -->
+
+        <nav class="main-nav">
+
+            <a 
+                href="index.html"
+                class="nav-link"
+                data-i18n="nav_home">
+
+                Home
+
+            </a>
+
+
+            <a 
+                href="AboutUs.html"
+                class="nav-link active"
+                data-i18n="nav_about">
+
+                About
+
+            </a>
+
+
+            <a 
+                href="index.html#solutions"
+                class="nav-link"
+                data-i18n="nav_services">
+
+                Solutions
+
+            </a>
+
+
+            <a 
+                href="#contact"
+                class="nav-link"
+                data-i18n="nav_contact">
+
+                Contact
+
+            </a>
+
+        </nav>
+
+
+        <!-- MOBILE BUTTON -->
+
+        <button 
+            class="mobile-menu"
+            aria-label="Open navigation menu">
+
+            ☰
+
+        </button>
+
+
+        <!-- RIGHT SIDE -->
+
+        <div class="navbar-right">
+
+
+            <!-- LANGUAGE -->
+
+            <div class="language-switch">
+
+
+                <button
+                    class="lang active"
+                    data-lang="en">
+
+                    EN
+
+                </button>
+
+
+                <button
+                    class="lang"
+                    data-lang="es">
+
+                    ES
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- CTA -->
+
+            <a
+                href="#contact"
+                class="primary-btn"
+                data-i18n="cta">
+
+                Get in touch
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+</header>
+
+<!-- ====================================================== -->
+<!-- HERO -->
+<!-- ====================================================== -->
+
+<section class="hero">
+
+    <div class="blob blob-one"></div>
+    <div class="blob blob-two"></div>
+    <div class="blob blob-three"></div>
+
+    <div class="stella-container hero-grid">
+
+        <div class="hero-left">
+
+            <p
+                class="section-tag"
+                data-i18n="hero_label">
+
+                ABOUT US
+
+            </p>
+
+            <h1>
+
+                <span
+                    data-i18n="hero_line1">
+
+                    Implementation
+
+                </span>
+
+                <span class="gradient">
+
+                    <span
+                        data-i18n="hero_line2">
+
+                        built around outcomes
+
+                    </span>
+
+                </span>
+
+                <span
+                    data-i18n="hero_line3">
+
+                    not activity.
+
+                </span>
+
+            </h1>
+
+        </div>
+
+        <div class="hero-right">
+
+            <p
+                data-i18n="hero_description">
+
+                We're an implementation partner
+                that measures success the same
+                way our clients do:
+                by the impact on their business.
+
+            </p>
+
+            <a
+                href="#contact"
+                class="hero-link"
+                data-i18n="hero_link">
+
+                Get in touch →
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ====================================================== -->
+<!-- WHAT WE DO -->
+<!-- ====================================================== -->
+
+<section class="what-we-do">
+
+    <div class="stella-container two-columns">
+
+        <div>
+
+            <p
+                class="section-tag"
+                data-i18n="what_label">
+
+                WHAT WE DO
+
+            </p>
+
+            <h2
+                data-i18n="what_title">
+
+                Helping companies own their technology.
+
+            </h2>
+
+        </div>
+
+        <div>
+
+            <p
+                class="big-text"
+                data-i18n="what_text">
+
+                We go beyond implementation.
+
+                We embed with your team,
+                understand your goals,
+                and deliver technology
+                that creates measurable impact
+                while giving your organization
+                complete ownership.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ====================================================== -->
+<!-- INDUSTRIES -->
+<!-- ====================================================== -->
+
+<section class="industries">
+
+    <div class="stella-container">
+
+        <div class="section-header">
+
+            <p
+                class="section-tag"
+                data-i18n="industries_label">
+
+                INDUSTRIES
+
+            </p>
+
+            <h2
+                data-i18n="industries_title">
+
+                Experience across multiple industries
+
+            </h2>
+
+        </div>
+
+        <div class="industries-grid">
+
+            <article class="industry-card">
+
+                <div class="industry-icon">
+
+                    🏦
+
+                </div>
+
+                <h3>
+
+                    Financial Services
+
+                </h3>
+
+            </article>
+
+            <article class="industry-card">
+
+                <div class="industry-icon">
+
+                    💳
+
+                </div>
+
+                <h3>
+
+                    Payments
+
+                </h3>
+
+            </article>
+
+            <article class="industry-card">
+
+                <div class="industry-icon">
+
+                    ☁️
+
+                </div>
+
+                <h3>
+
+                    SaaS
+
+                </h3>
+
+            </article>
+
+            <article class="industry-card">
+
+                <div class="industry-icon">
+
+                    🤖
+
+                </div>
+
+                <h3>
+
+                    Artificial Intelligence
+
+                </h3>
+
+            </article>
+
+            <article class="industry-card">
+
+                <div class="industry-icon">
+
+                    🚚
+
+                </div>
+
+                <h3>
+
+                    Logistics
+
+                </h3>
+
+            </article>
+
+            <article class="industry-card">
+
+                <div class="industry-icon">
+
+                    🛒
+
+                </div>
+
+                <h3>
+
+                    Retail
+
+                </h3>
+
+            </article>
+
+            <article class="industry-card">
+
+                <div class="industry-icon">
+
+                    🏭
+
+                </div>
+
+                <h3>
+
+                    Manufacturing
+
+                </h3>
+
+            </article>
+
+            <article class="industry-card">
+
+                <div class="industry-icon">
+
+                    📊
+
+                </div>
+
+                <h3>
+
+                    Data & Analytics
+
+                </h3>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- OUR BELIEFS -->
+<!-- ===================================================== -->
+
+<section class="beliefs">
+
+    <div class="stella-container">
+
+        <div class="belief-intro fade-up">
+
+            <p class="section-tag"
+            data-i18n="beliefs_label">
+                OUR BELIEFS
+            </p>
+
+            <h2 data-i18n="beliefs_title">
+
+                Technology should make companies
+                stronger,
+                <span class="gradient">
+                    not dependent.
+                </span>
+
+            </h2>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- STORY 01 -->
+<!-- ===================================================== -->
+
+<section class="story-block">
+
+    <div class="stella-container story-grid">
+
+        <div class="story-number">
+
+            01
+
+        </div>
+
+        <div class="story-content">
+
+            <div class="story-icon">
+
+                ⚐
+
+            </div>
+
+            <h2 data-i18n="story1_title">
+
+            We enable companies
+            to own their future.
+
+            </h2>
+
+            <p data-i18n="story1_text">
+
+                Our implementations are designed
+                for independence.
+
+                Every workflow,
+                automation,
+                integration and dashboard
+                is documented,
+                explained
+                and transferred to your team.
+
+            </p>
+
+            <p data-i18n="story1_text2">
+
+                We don't create dependency.
+
+                We create capability.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- STORY 02 -->
+<!-- ===================================================== -->
+
+<section class="story-block light">
+
+    <div class="stella-container story-grid">
+
+        <div class="story-number">
+
+            02
+
+        </div>
+
+        <div class="story-content">
+
+            <div class="story-icon">
+
+                ⊕
+
+            </div>
+
+            <h2 data-i18n="story2_title">
+
+                Every implementation
+                starts with outcomes.
+
+            </h2>
+
+            <p data-i18n="story2_text">
+
+                We don't begin with software.
+
+                We begin with your business.
+
+            </p>
+
+            <p data-i18n="story2_text2">
+
+                Every recommendation,
+                automation
+                and implementation decision
+                is measured against
+                measurable impact,
+                operational efficiency
+                and long-term scalability.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- STORY 03 -->
+<!-- ===================================================== -->
+
+<section class="story-block">
+
+    <div class="stella-container story-grid">
+
+        <div class="story-number">
+
+            03
+
+        </div>
+
+        <div class="story-content">
+
+            <div class="story-icon">
+
+                ⌛
+
+            </div>
+
+            <h2 data-i18n="story3_title">
+
+                Go-live
+                is only the beginning.
+
+            </h2>
+
+            <p data-i18n="story3_text">
+
+                Technology keeps evolving.
+
+                Businesses evolve even faster.
+
+            </p>
+
+            <p data-i18n="story3_text2">
+
+                That's why we continue supporting
+                optimization,
+                adoption,
+                governance,
+                automation
+                and continuous improvement
+                after launch.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- STORY 04 -->
+<!-- ===================================================== -->
+
+<section class="story-block light">
+
+    <div class="stella-container story-grid">
+
+        <div class="story-number">
+
+            04
+
+        </div>
+
+        <div class="story-content">
+
+            <div class="story-icon">
+
+                ⚡
+
+            </div>
+
+            <h2 data-i18n="story4_title">
+
+                We become
+                part of your team.
+
+            </h2>
+
+            <p data-i18n="story4_text">
+
+                We integrate quickly.
+
+                No long onboarding.
+
+                No unnecessary bureaucracy.
+
+            </p>
+
+            <p data-i18n="story4_text2">
+
+                Just experienced consultants
+                adding value
+                where your organization
+                needs it most.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- STORY 05 -->
+<!-- ===================================================== -->
+
+<section class="story-block">
+
+    <div class="stella-container story-grid">
+
+        <div class="story-number">
+
+            05
+
+        </div>
+
+        <div class="story-content">
+
+            <div class="story-icon">
+
+                ✦
+
+            </div>
+
+            <h2 data-i18n="story5_title">
+
+                Simplicity
+                creates value.
+
+            </h2>
+
+            <p data-i18n="story5_text">
+
+                The best solution
+                isn't always
+                the most complicated.
+
+            </p>
+
+            <p data-i18n="story5_text2">
+
+                We help organizations
+                identify
+
+                the right platform,
+
+                the right architecture,
+
+                and the right investment
+
+                at the right time.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- OUR PHILOSOPHY -->
+<!-- ===================================================== -->
+
+<section class="philosophy">
+
+    <div class="stella-container philosophy-grid">
+
+        <div>
+
+            <p class="section-tag" data-i18n="philosophy_label">
+
+                OUR PHILOSOPHY
+
+            </p>
+
+            <h2 data-i18n="philosophy_title">
+
+                Independence
+                is the real deliverable.
+
+            </h2>
+
+        </div>
+
+        <div>
+
+            <p data-i18n="philosophy_text">
+
+                Success isn't measured by
+                how long clients need us.
+
+            </p>
+
+            <p data-i18n="philosophy_text2">
+
+                It's measured by how confidently
+                their teams continue
+                improving,
+                scaling
+                and operating
+                after we've left.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- HOW WE WORK -->
+<!-- ===================================================== -->
+
+<section class="how-we-work">
+
+    <div class="stella-container">
+
+        <div class="section-heading">
+
+            <p class="section-tag" data-i18n="how_label">
+
+                HOW WE WORK
+
+            </p>
+
+            <h2 data-i18n="how_title">
+
+                We don't simply deliver projects.
+
+                <span class="gradient" data-i18n="how_title_gradient">
+
+                    We build capability.
+
+                </span>
+
+            </h2>
+
+        </div>
+
+        <div class="workflow">
+
+            <div class="workflow-item fade-up">
+
+                <div class="workflow-number">
+
+                    01
+
+                </div>
+
+                <div>
+
+                    <h3 data-i18n="workflow1_title">
+
+                        Understand
+
+                    </h3>
+
+                    <p data-i18n="workflow1_text">
+
+                        Before touching technology,
+                        we learn how your business
+                        actually works.
+
+                        Objectives,
+                        bottlenecks,
+                        stakeholders,
+                        metrics
+                        and future plans.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="workflow-item fade-up">
+
+                <div class="workflow-number">
+
+                    02
+
+                </div>
+
+                <div>
+
+                    <h3 data-i18n="workflow2_title">
+
+                        Design
+
+                    </h3>
+
+                    <p data-i18n="workflow2_text">
+
+                        Together we define
+                        the architecture,
+                        integrations,
+                        governance
+                        and operating model
+                        that best supports
+                        your growth.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="workflow-item fade-up">
+
+                <div class="workflow-number">
+
+                    03
+
+                </div>
+
+                <div>
+
+                    <h3 data-i18n="workflow3_title">
+
+                        Implement
+
+                    </h3>
+
+                    <p data-i18n="workflow3_text">
+
+                        Fast iterations,
+                        continuous communication
+                        and measurable milestones.
+
+                        No black boxes.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="workflow-item fade-up">
+
+                <div class="workflow-number">
+
+                    04
+
+                </div>
+
+                <div>
+
+                    <h3 data-i18n="workflow4_title">
+
+                        Transfer
+
+                    </h3>
+
+                    <p data-i18n="workflow4_text">
+
+                        Documentation,
+                        training,
+                        governance
+                        and knowledge transfer
+                        become part
+                        of every engagement.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- LARGE STATEMENT -->
+<!-- ===================================================== -->
+
+<section class="statement">
+
+    <div class="stella-container">
+
+        <h2 data-i18n="statement_title1">
+
+            Great implementations
+
+            don't create
+
+            better software.
+
+        </h2>
+
+        <h2 class="gradient" data-i18n="statement_title2">
+
+            They create
+
+            better companies.
+
+        </h2>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- WHY STELLABOLD -->
+<!-- ===================================================== -->
+
+<section class="why">
+
+    <div class="stella-container">
+
+        <div class="section-heading">
+
+            <p class="section-tag" data-i18n="why_label">
+
+                WHY STELLABOLD
+
+            </p>
+
+            <h2 data-i18n="why_title">
+
+                What makes us different
+
+            </h2>
+
+        </div>
+
+        <div class="why-grid"> 
+
+            <div class="why-card">
+
+                <div>
+
+                    🚀
+
+                </div>
+
+                <h3 data-i18n="why_card1_title">
+
+                    Faster adoption
+
+                </h3>
+
+                <p data-i18n="why_card1_text">
+
+                    We accelerate
+                    implementation
+                    while reducing risk.
+
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <div>
+
+                    🤝
+
+                </div>
+
+                <h3 data-i18n="why_card2_title">
+
+                    True partnership
+
+                </h3>
+
+                <p data-i18n="why_card2_text">
+
+                    We become part
+                    of your team,
+                    not another vendor.
+
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <div>
+
+                    📈
+
+                </div>
+
+                <h3 data-i18n="why_card3_title">
+
+                    Business first
+
+                </h3>
+
+                <p data-i18n="why_card3_text">
+
+                    Every recommendation
+                    is tied to measurable
+                    business outcomes.
+
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <div>
+
+                    🔒
+
+                </div>
+
+                <h3 data-i18n="why_card4_title">
+
+                    Independence
+
+                </h3>
+
+                <p data-i18n="why_card4_text">
+
+                    Your organization
+                    owns every process,
+                    every workflow
+                    and every decision.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- CTA -->
+<!-- ===================================================== -->
+
+<section id="contact" class="contact-cta">
+
+    <div class="stella-container">
+
+        <p class="section-tag" data-i18n="ready">
+
+            READY?
+
+        </p>
+
+        <h2 data-i18n="contact_title">
+
+            Ready to make
+
+            your investment
+
+            work for you?
+
+        </h2>
+
+        <p data-i18n="contact_text">
+
+            Whether you're starting
+            a new implementation,
+
+            recovering a project,
+
+            or scaling an existing platform,
+
+            we'd love to hear your story.
+
+        </p>
+
+        <a href="http://wa.me/525523630361"
+
+            target="_blank"
+
+            class="primary-btn big"
+
+            data-i18n="contact_button" >
+
+            Let's talk →
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- FOOTER -->
+<!-- ===================================================== -->
+
+ <footer class="footer" id="contact">
+
+    <!-- Background Glow -->
+
+    <div class="footer-glow"></div>
+
+
+    <!-- Main Footer -->
+
+    <section class="footer-main">
+
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                <!-- ===================================================== -->
+                <!-- BRAND -->
+                <!-- ===================================================== -->
+
+                <div class="footer-brand">
+
+                    <img
+
+                        src="assets/stellabold-logo.png"
+
+                        alt="Stellabold"
+
+                        onerror="
+                        this.style.display='none';
+                        this.nextElementSibling.style.display='block';
+                        ">
+
+
+                    <span class="footer-brand-title">
+
+                        STELLABOLD<span>.</span>
+
+                    </span>
+
+
+                    <p class="footer-description" data-i18n="footer_text">
+
+                            Advisory & Implementation Services.
+                            Tu partner estratégico para operaciones
+                            financieras complejas.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- ===================================================== -->
+                <!-- COMPANY -->
+                <!-- ===================================================== -->
+
+                <div class="footer-column">
+
+                    <h5 data-i18n="footer_company">
+
+                            Company
+
+                    </h5>
+
+
+                    <nav class="footer-links">
+
+                        <a
+                            href="index.html#solutions"
+                            class="footer-link" 
+                            data-i18n="footer_home">
+
+                                Home
+
+                        </a>
+
+
+                        <a
+                            href="index.html#methodology"
+                            class="footer-link"
+                            data-i18n="footer_methodology"
+                            >
+
+                                Methodology
+
+                        </a>
+
+
+                        <a
+                            href="aboutus.html"
+                            class="footer-link"
+                            data-i18n="footer_about"
+                            >
+
+                                About Us
+
+                        </a>
+
+                    </nav>
+
+                </div>
+
+
+
+                <!-- ===================================================== -->
+                <!-- CONTACT -->
+                <!-- ===================================================== -->
+
+                <div class="footer-column">
+
+                    <h5 data-i18n="footer_contact">
+
+                            Contact
+
+                        </span>
+
+                    </h5>
+
+
+                    <nav class="footer-links">
+
+                        <a
+
+                            href="https://www.linkedin.com/company/stellabold"
+
+                            target="_blank"
+
+                            class="footer-link">
+
+                            LinkedIn
+
+                        </a>
+
+
+                        <a
+
+                            href="index.html#contact"
+
+                            class="footer-link"
+                            data-i18n="footer_schedule">
+
+                                Schedule Call
+                        </a>
+
+
+                        <a
+
+                            href="mailto:hello@stellabold.com"
+
+                            class="footer-link">
+
+                            hello@stellabold.com
+
+                        </a>
+
+                    </nav>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ===================================================== -->
+            <!-- BOTTOM -->
+            <!-- ===================================================== -->
+
+            <div class="footer-bottom">
+
+                <p data-i18n="footer_bottom_text">
+
+                        © 2026 Stellabold.
+                        All rights reserved.
+
+                    </span>
+
+                </p>
+
+
+                <div class="footer-bottom-links">
+
+                    <a href="#" data-i18n="footer_privacy">
+
+                            Privacy Policy
+
+                    </a>
+
+
+                    <a href="#" data-i18n="footer_terms">
+                            Terms of Service
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</footer>
+
+<script src="js/translations.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js"></script>
+<script src="js/animations.js"></script>
+
+</body>
+
+</html>
