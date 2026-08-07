@@ -1360,7 +1360,7 @@ document.addEventListener(
 
         "stellabold-language"
 
-    ) || "en";
+    ) || "es";
 
 
 

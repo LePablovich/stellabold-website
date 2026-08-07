@@ -849,65 +849,6 @@
             currentActive = id;
         }
 
-        // Configuración Bilingüe
-        function toggleLanguage() {
-            const currentLang = localStorage.getItem('lang') || 'es';
-            const newLang = currentLang === 'en' ? 'es' : 'en';
-            setLanguage(newLang);
-        }
-
-        function setLanguage(lang) {
-
-            document.querySelectorAll('.lang').forEach(button => {
-
-                button.classList.toggle(
-                    'active',
-                    button.dataset.lang === lang
-                );
-
-            });
-
-            document.documentElement.lang = lang;
-            localStorage.setItem('lang', lang);
-            
-            const langToggle = document.querySelector('.lang-toggle');
-            if (langToggle) {
-                langToggle.textContent = lang === 'en' ? 'ES' : 'EN';
-            }
-
-            // Alternar elementos por clase
-            document.querySelectorAll('.lang-es, .lang-en').forEach(el => {
-                if (lang === 'en') {
-                    if (el.classList.contains('lang-en')) {
-                        el.style.display = 'inline';
-                    } else {
-                        el.style.display = 'none';
-                    }
-                } else {
-                    if (el.classList.contains('lang-es')) {
-                        el.style.display = 'inline';
-                    } else {
-                        el.style.display = 'none';
-                    }
-                }
-            });
-        }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            const savedLang = localStorage.getItem('lang') || 'es';
-            setLanguage(savedLang);
-
-            document.querySelectorAll('.lang').forEach(button => {
-
-                button.addEventListener('click', () => {
-
-                    setLanguage(button.dataset.lang);
-
-                });
-
-            });
-        });
-
         function scrollToInitialHash() {
             if (!window.location.hash) return;
 
