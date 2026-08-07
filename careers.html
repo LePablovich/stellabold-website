@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | Stellabold</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/stellabold-favicon.png">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        stella: {
+                            accent: '#3b82f6', // Tech Blue
+                            accentHover: '#2563eb'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Project CSS -->
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/careers.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/consent.css">
+
+</head>
+<body class="antialiased selection:bg-stella-accent selection:text-white">
+
+<!-- ====================================================== -->
+<!-- NAVBAR -->
+<!-- ====================================================== -->
+
+<header class="navbar">
+
+    <div class="stella-container">
+
+        <!-- LOGO -->
+
+        <a href="index.html" class="logo">
+
+            <img
+                src="assets/stellabold-logo.png"
+                alt="Stellabold logo"
+
+                onerror="
+                this.style.display='none';
+                this.nextElementSibling.style.display='inline';
+                "
+            >
+
+            <span class="logo-text">
+
+                STELLABOLD<span>.</span>
+
+            </span>
+
+        </a>
+
+
+        <!-- DESKTOP NAVIGATION -->
+
+        <nav class="main-nav">
+
+            <a 
+                href="index.html"
+                class="nav-link"
+                data-i18n="nav_home">
+
+                Home
+
+            </a>
+
+
+            <a 
+                href="AboutUs.html"
+                class="nav-link"
+                data-i18n="nav_about">
+
+                About
+
+            </a>
+
+
+            <a 
+                href="index.html#solutions"
+                class="nav-link"
+                data-i18n="nav_services">
+
+                Solutions
+
+            </a>
+
+
+            <a 
+                href="careers.html"
+                class="nav-link active"
+                data-i18n="nav_contact">
+
+                Careers
+
+            </a>
+
+        </nav>
+
+
+        <!-- MOBILE BUTTON -->
+
+        <button 
+            class="mobile-menu"
+            aria-label="Open navigation menu">
+
+            ☰
+
+        </button>
+
+
+        <!-- RIGHT SIDE -->
+
+        <div class="navbar-right">
+
+
+            <!-- LANGUAGE -->
+
+            <div class="language-switch">
+
+
+                <button
+                    class="lang active"
+                    data-lang="en">
+
+                    EN
+
+                </button>
+
+
+                <button
+                    class="lang"
+                    data-lang="es">
+
+                    ES
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- CTA -->
+
+            <a
+                href="#contact"
+                class="primary-btn"
+                data-i18n="cta">
+
+                Get in touch
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+</header>
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-16 lg:pt-48 lg:pb-24 overflow-hidden bg-white">
+        <div class="absolute inset-0 grid-pattern opacity-60"></div>
+        <div class="absolute top-0 right-0 -mr-64 -mt-64 w-[600px] h-[600px] rounded-full bg-blue-50 blur-[120px]"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <span class="inline-block py-1 px-3 rounded-full bg-gray-100 border border-gray-200 text-xs font-bold tracking-widest uppercase text-stella-accent mb-6 shadow-sm" data-i18n="careers_label">
+                    Careers
+                </span>
+                
+                <h1 class="text-4xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6 text-gray-900" data-i18n="careers_title">
+                    W H Y &nbsp; J O I N &nbsp; U S
+                </h1>
+                
+                <p class="text-xl md:text-2xl font-semibold text-gray-800 mb-6" data-i18n="careers_subtitle">
+                    Work that matters, with people who know their craft.
+                </p>
+
+                <p class="text-lg text-gray-600 leading-relaxed" data-i18n="careers_desc">
+                    Implementation is where plans meet reality. Our team brings together consultants, engineers, and project leads who thrive in that space. We're solving problems that are never quite the same twice, and building lasting relationships with the clients who trust us to get it right.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-16 bg-gray-50 border-t border-gray-200 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Card 1 -->
+                <div class="glass-card rounded-2xl p-8">
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 border border-blue-100 shadow-sm">
+                        <span class="emoji-icon">🧩</span>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 text-gray-900" data-i18n="career_card1">
+                        Complex, varied work
+                    </h4>
+                    <p class="text-gray-600 leading-relaxed" data-i18n="career_cardtext1">
+                        No two implementations are identical. You'll develop deep expertise across industries, platforms, and business models.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-card rounded-2xl p-8">
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 border border-blue-100 shadow-sm">
+                        <span class="emoji-icon">👥</span>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 text-gray-900">
+                        <span class="lang-es">Equipos muy unidos</span>
+                        <span class="lang-en" style="display:none;">Tight-knit teams</span>
+                    </h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        <span class="lang-es">Equipos de proyecto pequeños y de alta confianza donde tus contribuciones son visibles y tu voz se escucha desde el primer día.</span>
+                        <span class="lang-en" style="display:none;">Small, high-trust project teams where your contributions are visible and your voice is heard from day one.</span>
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-card rounded-2xl p-8">
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 border border-blue-100 shadow-sm">
+                        <span class="emoji-icon">📈</span>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 text-gray-900">
+                        <span class="lang-es">Crecimiento acelerado</span>
+                        <span class="lang-en" style="display:none;">Accelerated growth</span>
+                    </h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        <span class="lang-es">Invertimos seriamente en tu desarrollo con mentoría estructurada, certificaciones y un camino claro hacia roles senior.</span>
+                        <span class="lang-en" style="display:none;">We invest seriously in your development with structured mentorship, certifications, and a clear path to seniority.</span>
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glass-card rounded-2xl p-8">
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 border border-blue-100 shadow-sm">
+                        <span class="emoji-icon">🏙️</span>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 text-gray-900">
+                        <span class="lang-es">Clientes que valen la pena</span>
+                        <span class="lang-en" style="display:none;">Clients worth working with</span>
+                    </h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        <span class="lang-es">Nos asociamos con organizaciones que se toman en serio la transformación operativa, no solo en comprar licencias de software.</span>
+                        <span class="lang-en" style="display:none;">We partner with organizations that are serious about transformation, not just buying software.</span>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-24 bg-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-16 text-center max-w-3xl mx-auto">
+                <span class="inline-block py-1 px-3 rounded-full bg-blue-50 border border-blue-100 text-xs font-bold tracking-widest uppercase text-stella-accent mb-4">
+                    <span class="lang-es">Cultura Stellabold</span><span class="lang-en" style="display:none;">Stellabold Culture</span>
+                </span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mb-6 text-gray-900 tracking-tight">
+                    <span class="lang-es">N U E S T R O S &nbsp; V A L O R E S</span>
+                    <span class="lang-en" style="display:none;">O U R &nbsp; V A L U E S</span>
+                </h2>
+                <p class="text-xl font-medium text-gray-800 mb-4">
+                    <span class="lang-es">Los principios bajo los que trabajamos</span>
+                    <span class="lang-en" style="display:none;">The principles we work by</span>
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    <span class="lang-es">Estos no son eslóganes aspiracionales. Son los estándares que nos exigimos cuando el trabajo se pone difícil y la presión aumenta.</span>
+                    <span class="lang-en" style="display:none;">These aren't aspirational slogans. They're the standards we hold ourselves to when the work gets hard.</span>
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-12">
+                
+                <!-- Value 1 -->
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 mt-1">
+                        <div class="w-12 h-12 rounded-full bg-gray-50 border border-gray-200 flex items-center justify-center shadow-sm">
+                            <span class="emoji-icon">👁️</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-gray-900">
+                            <span class="lang-es">Claridad sobre comodidad</span>
+                            <span class="lang-en" style="display:none;">Clarity over comfort</span>
+                        </h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            <span class="lang-es">Decimos lo que se tiene que decir, a los clientes, entre nosotros y a nosotros mismos. La retroalimentación honesta es un acto de respeto, no de crítica.</span>
+                            <span class="lang-en" style="display:none;">We say what needs to be said, to clients, to each other, and to ourselves. Honest feedback is an act of respect, not criticism.</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Value 2 -->
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 mt-1">
+                        <div class="w-12 h-12 rounded-full bg-gray-50 border border-gray-200 flex items-center justify-center shadow-sm">
+                            <span class="emoji-icon">🛡️</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-gray-900">
+                            <span class="lang-es">Responsabilidad por defecto</span>
+                            <span class="lang-en" style="display:none;">Accountable by default</span>
+                        </h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            <span class="lang-es">Nos hacemos dueños de los resultados, no solo de las entregas. Si algo no funciona, lo decimos a tiempo y aportamos soluciones junto con el problema.</span>
+                            <span class="lang-en" style="display:none;">We own outcomes, not just outputs. If something isn't working, we say so early and bring solutions alongside the problem.</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Value 3 -->
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 mt-1">
+                        <div class="w-12 h-12 rounded-full bg-gray-50 border border-gray-200 flex items-center justify-center shadow-sm">
+                            <span class="emoji-icon">🔄</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-gray-900">
+                            <span class="lang-es">Mejora continua</span>
+                            <span class="lang-en" style="display:none;">Always improving</span>
+                        </h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            <span class="lang-es">Cada proyecto nos deja más afilados que el anterior. Documentamos lo que aprendemos y lo compartimos libremente; no acaparamos conocimiento.</span>
+                            <span class="lang-en" style="display:none;">Every project leaves us sharper than the last. We document what we learn and share it freely - no knowledge hoarding.</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Value 4 -->
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 mt-1">
+                        <div class="w-12 h-12 rounded-full bg-gray-50 border border-gray-200 flex items-center justify-center shadow-sm">
+                            <span class="emoji-icon">🏆</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-gray-900">
+                            <span class="lang-es">El éxito del cliente es el nuestro</span>
+                            <span class="lang-en" style="display:none;">Client success is our success</span>
+                        </h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            <span class="lang-es">Nos medimos por los resultados que los clientes logran, mucho después de la salida a producción. Relaciones basadas en la confianza, no en la dependencia.</span>
+                            <span class="lang-en" style="display:none;">We measure ourselves by the results clients achieve, long after go-live. Relationships built on trust, not dependency.</span>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+<!-- ===================================================== -->
+<!-- FOOTER -->
+<!-- ===================================================== -->
+
+ <footer class="footer" id="contact">
+
+    <!-- Background Glow -->
+
+    <div class="footer-glow"></div>
+
+
+    <!-- CTA -->
+
+    <section class="footer-cta">
+
+        <div class="footer-container">
+
+            <h2 class="footer-title" data-i18n="careers_cta_footer">
+
+                Ready to find your role?
+                
+            </h2>
+
+
+            <button class="footer-button" data-i18n="careers_cta_button" onclick="window.open('https://wa.me/525523630361', '_blank')">
+
+                    View Open Positions
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Main Footer -->
+
+    <section class="footer-main">
+
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                 <!-- ===================================================== -->
+                <!-- BRAND -->
+                <!-- ===================================================== -->
+
+                <div class="footer-brand">
+
+                    <img
+
+                        src="assets/stellabold-logo.png"
+
+                        alt="Stellabold"
+
+                        onerror="
+                        this.style.display='none';
+                        this.nextElementSibling.style.display='block';
+                        ">
+
+
+                    <span class="footer-brand-title">
+
+                        STELLABOLD<span>.</span>
+
+                    </span>
+
+
+                    <p class="footer-description" data-i18n="footer_text">
+
+                            Advisory & Implementation Services.
+                            Tu partner estratégico para operaciones
+                            financieras complejas.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- ===================================================== -->
+                <!-- COMPANY -->
+                <!-- ===================================================== -->
+
+                <div class="footer-column">
+
+                    <h5 data-i18n="footer_company">
+
+                            Company
+
+                    </h5>
+
+
+                    <nav class="footer-links">
+
+                        <a
+                            href="index.html#solutions"
+                            class="footer-link" 
+                            data-i18n="footer_home">
+
+                                Home
+
+                        </a>
+
+
+                        <a
+                            href="index.html#methodology"
+                            class="footer-link"
+                            data-i18n="footer_methodology"
+                            >
+
+                                Methodology
+
+                        </a>
+
+
+                        <a
+                            href="aboutus.html"
+                            class="footer-link"
+                            data-i18n="footer_about"
+                            >
+
+                                About Us
+
+                        </a>
+
+                    </nav>
+
+                </div>
+
+
+
+                <!-- ===================================================== -->
+                <!-- CONTACT -->
+                <!-- ===================================================== -->
+
+                <div class="footer-column">
+
+                    <h5 data-i18n="footer_contact">
+
+                            Contact
+
+                        </span>
+
+                    </h5>
+
+
+                    <nav class="footer-links">
+
+                        <a
+
+                            href="https://www.linkedin.com/company/stellabold"
+
+                            target="_blank"
+
+                            class="footer-link">
+
+                            LinkedIn
+
+                        </a>
+
+
+                        <a
+
+                            href="https://wa.me/525523630361"
+
+                            target="_blank"
+
+                            class="footer-link"
+                            data-i18n="footer_schedule">
+
+                                Schedule Call
+                        </a>
+
+
+                        <a
+
+                            href="mailto:hello@stellabold.com"
+
+                            class="footer-link">
+
+                            hello@stellabold.com
+
+                        </a>
+
+                    </nav>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ===================================================== -->
+            <!-- BOTTOM -->
+            <!-- ===================================================== -->
+
+            <div class="footer-bottom">
+
+                <p data-i18n="footer_bottom_text">
+
+                        © 2026 Stellabold.
+                        All rights reserved.
+
+                    </span>
+
+                </p>
+
+
+                <div class="footer-bottom-links">
+
+                    <a href="privacy.html" data-i18n="footer_privacy">
+
+                            Privacy Policy
+
+                    </a>
+
+
+                    <a href="#" data-i18n="footer_terms">
+                            Terms of Service
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/consent.js"></script>
+</body>
+</html>

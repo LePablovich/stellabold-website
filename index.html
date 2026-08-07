@@ -40,6 +40,7 @@
     <link rel="stylesheet" href="css/navbar.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/consent.css">
 
 
 </head>
@@ -111,11 +112,11 @@
 
 
             <a 
-                href="#contact"
+                href="careers.html"
                 class="nav-link"
                 data-i18n="nav_contact">
 
-                Contact
+                Careers
 
             </a>
 
@@ -393,7 +394,7 @@
                             <div id="content-1" class="accordion-wrapper is-open mt-1">
                                 <div class="accordion-inner">
                                     <p class="text-gray-600 text-sm leading-relaxed pb-4" data-i18n="step_1_description">
-                                        We invest the necessary time to understand your business. This includes how you create value, your strategic levers and bottlenecks.
+                                        We spend the time necessary to understand your business. Including how you create value, your business levers and bottlenecks.
                                     </p>
                                 </div>
                             </div>
@@ -414,7 +415,7 @@
                             <div id="content-2" class="accordion-wrapper mt-1">
                                 <div class="accordion-inner">
                                     <p class="text-gray-600 text-sm leading-relaxed pb-4" data-i18n="step_2_description">
-                                        We immerse ourselves in your operations, processes and market. In this phase, we also map key processes within your organization.
+                                        We dive into your operation, its processes and the market. In this phase, we also map key processes within your org.
                                     </p>
                                 </div>
                             </div>
@@ -435,7 +436,7 @@
                             <div id="content-3" class="accordion-wrapper mt-1">
                                 <div class="accordion-inner">
                                     <p class="text-gray-600 text-sm leading-relaxed pb-4" data-i18n="step_3_description">
-                                        We continuously analyze your operations to minimize operational pain points and improve customer experience.
+                                        We analyze your operation continuously to minimize customer and operational pain.
                                     </p>
                                 </div>
                             </div>
@@ -456,7 +457,7 @@
                             <div id="content-4" class="accordion-wrapper mt-1">
                                 <div class="accordion-inner">
                                     <p class="text-gray-600 text-sm leading-relaxed pb-4" data-i18n="step_4_description">
-                                        We create solutions to improve your results based on operational and user experience mapped during the ideation phase. 
+                                        We create solutions to improve your outcome based on user experience mapped during the ideation phase.
                                     </p>
                                 </div>
                             </div>
@@ -477,7 +478,7 @@
                             <div id="content-5" class="accordion-wrapper mt-1">
                                 <div class="accordion-inner">
                                     <p class="text-gray-600 text-sm leading-relaxed pb-4" data-i18n="step_5_description">
-                                        We work hand in hand with your team on a roadmap to implement and deploy the solution in an agile and disruptive manner.
+                                        We work with your team on a roadmap to implement the solution in an agile way.
                                     </p>
                                 </div>
                             </div>
@@ -499,7 +500,7 @@
                             <div id="content-6" class="accordion-wrapper mt-1">
                                 <div class="accordion-inner">
                                     <p class="text-gray-600 text-sm leading-relaxed pb-4" data-i18n="step_6_description">
-                                        We measure the impact generated with monthly value-added reports, ensuring the solution scales with your business.
+                                        We measure value with monthly added value reports.
                                     </p>
                                 </div>
                             </div>
@@ -658,7 +659,7 @@
                     <nav class="footer-links">
 
                         <a
-                            href="index.html#solutions"
+                            href="index.html"
                             class="footer-link" 
                             data-i18n="footer_home">
 
@@ -726,7 +727,9 @@
 
                         <a
 
-                            href="index.html#contact"
+                            href="https://wa.me/525523630361"
+
+                            target="_blank"
 
                             class="footer-link"
                             data-i18n="footer_schedule">
@@ -771,7 +774,7 @@
 
                 <div class="footer-bottom-links">
 
-                    <a href="#" data-i18n="footer_privacy">
+                    <a href="privacy.html" data-i18n="footer_privacy">
 
                             Privacy Policy
 
@@ -904,9 +907,34 @@
 
             });
         });
+
+        function scrollToInitialHash() {
+            if (!window.location.hash) return;
+
+            const targetId = decodeURIComponent(
+                window.location.hash.slice(1)
+            );
+            const target = document.getElementById(targetId);
+
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'auto',
+                    block: 'start'
+                });
+            }
+        }
+
+        window.addEventListener('load', function() {
+            requestAnimationFrame(scrollToInitialHash);
+
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(scrollToInitialHash);
+            }
+        });
     </script>
 
     <script src="js/translations.js"></script>
+    <script src="js/consent.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js"></script>
     <script src="js/animations.js"></script>
