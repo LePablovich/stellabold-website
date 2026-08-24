@@ -1401,15 +1401,59 @@ document.addEventListener(
 
     if(menuButton){
 
+        const navbar = document.querySelector(".navbar");
+
+
+        menuButton.setAttribute("aria-expanded", "false");
+
 
         menuButton.addEventListener(
         "click",
         ()=>{
 
 
-            document
-            .querySelector(".navbar")
-            .classList.toggle("nav-open");
+            const isOpen = navbar.classList.toggle("nav-open");
+
+
+            menuButton.setAttribute(
+                "aria-expanded",
+                String(isOpen)
+            );
+
+
+        });
+
+
+        navbar.querySelectorAll(
+            ".main-nav .nav-link, .main-nav .mobile-nav-cta"
+        )
+        .forEach(link=>{
+
+
+            link.addEventListener("click", ()=>{
+
+
+                navbar.classList.remove("nav-open");
+                menuButton.setAttribute("aria-expanded", "false");
+
+
+            });
+
+
+        });
+
+
+        document.addEventListener("keydown", event=>{
+
+
+            if(event.key === "Escape"){
+
+
+                navbar.classList.remove("nav-open");
+                menuButton.setAttribute("aria-expanded", "false");
+
+
+            }
 
 
         });

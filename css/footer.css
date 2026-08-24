@@ -349,7 +349,7 @@
         padding:
 
             5rem 0
-            2.5rem;
+            6rem;
 
     }
 
@@ -372,6 +372,37 @@
         flex-wrap:wrap;
 
         justify-content:center;
+
+    }
+
+    .footer-button{
+
+        width:min(100%,320px);
+
+        min-height:50px;
+
+    }
+
+    .footer-cta{
+
+        margin-bottom:3.5rem;
+
+    }
+
+    .footer-grid{
+
+        gap:2.25rem;
+
+    }
+
+}
+
+
+@media(max-width:420px){
+
+    .footer-title{
+
+        font-size:2rem;
 
     }
 

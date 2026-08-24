@@ -414,6 +414,15 @@ body{
 @media(max-width:1024px){
 
 
+    #methodology .sticky{
+
+        position:static;
+
+        top:auto;
+
+    }
+
+
     .word-slider{
 
         display:block;
@@ -482,6 +491,13 @@ body{
 /* SMALL MOBILE */
 
 @media(max-width:420px){
+
+
+    .max-w-5xl > h1{
+
+        font-size:clamp(2.65rem,13vw,3rem);
+
+    }
 
 
     .industry-logo{

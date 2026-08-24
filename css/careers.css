@@ -29,3 +29,25 @@
             font-size: 1.75rem;
             line-height: 1;
         }
+
+        @media(max-width:768px) {
+            .careers-hero [data-i18n="careers_title"] {
+                font-size:clamp(1.85rem,9vw,2.75rem);
+                line-height:1.15;
+                letter-spacing:.04em;
+                overflow-wrap:anywhere;
+            }
+
+            .career-animate h2 {
+                font-size:clamp(1.75rem,8vw,2.75rem);
+                line-height:1.15;
+                letter-spacing:.04em;
+                overflow-wrap:anywhere;
+            }
+        }
+
+        @media(max-width:420px) {
+            .career-animate.flex {
+                gap:1rem;
+            }
+        }

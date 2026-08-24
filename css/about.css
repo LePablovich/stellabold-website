@@ -862,4 +862,390 @@ CONTACT CTA
 }
 
 
+/* =======================================================
+RESPONSIVE
+======================================================= */
+
+
+@media(max-width:1024px){
+
+    .hero-grid,
+    .two-columns,
+    .philosophy-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .hero-grid{
+
+        gap:3.5rem;
+
+    }
+
+
+    .two-columns,
+    .philosophy-grid{
+
+        gap:3rem;
+
+    }
+
+
+    .industries-grid,
+    .why-grid{
+
+        grid-template-columns:repeat(2,minmax(0,1fr));
+
+    }
+
+
+    .story-grid{
+
+        grid-template-columns:110px minmax(0,1fr);
+
+        gap:3rem;
+
+    }
+
+
+    .story-number{
+
+        font-size:6rem;
+
+        letter-spacing:-4px;
+
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .hero-grid,
+    .two-columns,
+    .industries-grid,
+    .story-grid,
+    .philosophy-grid,
+    .why-grid,
+    .workflow-item{
+
+        min-width:0;
+
+    }
+
+
+    .hero{
+
+        padding:7.75rem 0 5rem;
+
+    }
+
+
+    .hero-grid{
+
+        gap:2.25rem;
+
+    }
+
+
+    .hero h1{
+
+        font-size:clamp(2.25rem,10.5vw,4.5rem);
+
+        line-height:.98;
+
+        letter-spacing:-2px;
+
+        overflow-wrap:break-word;
+
+    }
+
+
+    .hero-right p,
+    .big-text,
+    .story-content p,
+    .philosophy p,
+    .contact-cta p:not(.section-tag){
+
+        font-size:1.05rem;
+
+        line-height:1.75;
+
+    }
+
+
+    .hero-link{
+
+        margin-top:1.5rem;
+
+    }
+
+
+    .section-tag{
+
+        margin-bottom:1.125rem;
+
+        letter-spacing:.24em;
+
+    }
+
+
+    .what-we-do,
+    .industries,
+    .story-block,
+    .philosophy,
+    .how-we-work,
+    .why{
+
+        padding:5rem 0;
+
+    }
+
+
+    .two-columns,
+    .philosophy-grid{
+
+        gap:2rem;
+
+    }
+
+
+    .what-we-do h2,
+    .section-header h2,
+    .story-content h2,
+    .philosophy h2,
+    .section-heading h2,
+    .contact-cta h2{
+
+        font-size:clamp(2.25rem,10vw,3.5rem);
+
+        line-height:1.05;
+
+        letter-spacing:-1.5px;
+
+        overflow-wrap:anywhere;
+
+    }
+
+
+    .section-header,
+    .section-heading{
+
+        margin-bottom:3rem;
+
+    }
+
+
+    .industries-grid,
+    .why-grid{
+
+        gap:1rem;
+
+    }
+
+
+    .industry-card,
+    .why-card{
+
+        padding:1.75rem;
+
+    }
+
+
+    .beliefs{
+
+        padding:5.5rem 0;
+
+    }
+
+
+    .belief-intro h2{
+
+        font-size:clamp(2.5rem,11vw,4rem);
+
+        line-height:1.02;
+
+        letter-spacing:-2px;
+
+        overflow-wrap:anywhere;
+
+    }
+
+
+    .story-grid{
+
+        grid-template-columns:1fr;
+
+        gap:1.25rem;
+
+    }
+
+
+    .story-number{
+
+        position:static;
+
+        font-size:4rem;
+
+        letter-spacing:-2px;
+
+    }
+
+
+    .story-icon{
+
+        width:58px;
+
+        height:58px;
+
+        margin-bottom:1.5rem;
+
+        border-radius:16px;
+
+        font-size:1.6rem;
+
+    }
+
+
+    .story-content h2{
+
+        margin-bottom:1.5rem;
+
+    }
+
+
+    .workflow-item{
+
+        grid-template-columns:52px minmax(0,1fr);
+
+        gap:1rem;
+
+        padding:2rem 0;
+
+    }
+
+
+    .workflow-number{
+
+        font-size:1.5rem;
+
+    }
+
+
+    .workflow-item h3{
+
+        margin-bottom:.75rem;
+
+        font-size:1.4rem;
+
+        line-height:1.25;
+
+        overflow-wrap:anywhere;
+
+    }
+
+
+    .workflow-item p{
+
+        font-size:1rem;
+
+        line-height:1.65;
+
+    }
+
+
+    .statement{
+
+        padding:1.5rem 0 5.5rem;
+
+    }
+
+
+    .statement h2{
+
+        font-size:clamp(2.75rem,12vw,4.5rem);
+
+        line-height:1.02;
+
+        letter-spacing:-2px;
+
+        overflow-wrap:anywhere;
+
+    }
+
+
+    .contact-cta{
+
+        padding:5.5rem 0;
+
+    }
+
+
+    .contact-cta p:not(.section-tag){
+
+        margin-top:1.5rem;
+
+    }
+
+
+    .blob{
+
+        filter:blur(90px);
+
+    }
+
+
+    .blob-one{
+
+        width:360px;
+
+        height:360px;
+
+        right:-210px;
+
+    }
+
+
+    .blob-two{
+
+        width:320px;
+
+        height:320px;
+
+    }
+
+}
+
+
+@media(max-width:540px){
+
+    .industries-grid,
+    .why-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .workflow-item{
+
+        grid-template-columns:42px minmax(0,1fr);
+
+        gap:.75rem;
+
+    }
+
+
+    .belief-intro h2,
+    .statement h2{
+
+        hyphens:auto;
+
+    }
+
+}
+
+
 

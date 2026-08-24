@@ -5,8 +5,10 @@
     bottom:1rem;
     z-index:10000;
     max-width:760px;
+    max-height:calc(100dvh - 2rem);
     margin:0 auto;
     padding:1.25rem;
+    overflow-y:auto;
     border:1px solid #e2e8f0;
     border-radius:1rem;
     background:rgba(255,255,255,.98);
@@ -107,5 +109,11 @@
 
     .privacy-consent-button{
         width:100%;
+    }
+
+    .privacy-preferences-button{
+        right:.75rem;
+        bottom:.75rem;
+        max-width:calc(100% - 1.5rem);
     }
 }
